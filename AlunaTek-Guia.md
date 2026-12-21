@@ -8,3 +8,5 @@ Repositorio de AlunaTek.
 - [Seguridad](AlunaTek-Seguridad)
 
 [README del repositorio](https://github.com/AlunaTek-team/openproject-capacity-plugin/blob/main/README.md)
+
+[Referencias del código](AlunaTek-Referencias)
