@@ -10,3 +10,5 @@ Documentación técnica del proyecto de AlunaTek.
 ## Explorar el proyecto
 
 [Guía técnica](AlunaTek-Guia) · [Ficha técnica](AlunaTek-Ficha-tecnica) · [Contribución](AlunaTek-Guia-de-contribucion)
+
+[Recorrido del proyecto](AlunaTek-Recorrido-del-proyecto)
