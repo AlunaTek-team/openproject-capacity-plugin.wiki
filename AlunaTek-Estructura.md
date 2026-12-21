@@ -1,3 +1,5 @@
+![AlunaTek · openproject-capacity-plugin](AlunaTek-Header.png)
+
 # Estructura de openproject-capacity-plugin
 
 Contenido de la raíz de la rama `main`

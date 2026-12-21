@@ -1,3 +1,5 @@
+![AlunaTek · openproject-capacity-plugin](AlunaTek-Header.png)
+
 # Seguridad de openproject-capacity-plugin
 
 - Revisa los permisos necesarios antes de conceder acceso.

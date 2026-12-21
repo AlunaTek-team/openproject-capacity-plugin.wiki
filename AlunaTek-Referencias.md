@@ -1,3 +1,5 @@
+![AlunaTek · openproject-capacity-plugin](AlunaTek-Header.png)
+
 # Referencias de openproject-capacity-plugin
 
 Fuentes de la rama `main`.

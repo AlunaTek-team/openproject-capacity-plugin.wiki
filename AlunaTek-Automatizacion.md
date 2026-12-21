@@ -1,3 +1,5 @@
+![AlunaTek · openproject-capacity-plugin](AlunaTek-Header.png)
+
 # Automatización de openproject-capacity-plugin
 
 Flujos declarados en GitHub Actions

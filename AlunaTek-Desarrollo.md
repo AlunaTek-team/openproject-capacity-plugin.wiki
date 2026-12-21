@@ -1,3 +1,5 @@
+![AlunaTek · openproject-capacity-plugin](AlunaTek-Header.png)
+
 # Desarrollo de openproject-capacity-plugin
 
 Consulta [README del repositorio](https://github.com/AlunaTek-team/openproject-capacity-plugin/blob/main/README.md) para requisitos y configuración específica.

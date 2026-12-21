@@ -1,3 +1,5 @@
+![AlunaTek · openproject-capacity-plugin](AlunaTek-Header.png)
+
 # openproject-capacity-plugin
 
 Repositorio de AlunaTek.
